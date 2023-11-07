@@ -1,1 +1,1 @@
-Welcome to the acNET wiki!
+acNET 위키에 오신걸 환영합니다!
